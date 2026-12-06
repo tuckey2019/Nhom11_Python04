@@ -1,0 +1,200 @@
+[
+    {
+        "ticket_code": "TK-24069",
+        "license_plate": "57A-480.56",
+        "slot_id": "A06",
+        "entry_time": "2026-08-27 17:05:53",
+        "checkout_time": "2026-08-27 17:07:26",
+        "parked_hours": 0.03,
+        "fee_raw": 20000,
+        "fee_encrypted": "gAAAAABqkAxeSeH1w4iYllJHDocUP3-kOVXHo9pOMuSOxzn5y9yrTb2bmI8n48Tg-JdYD466uG3HKT9r8HXbNVtRv_afjxphTQ==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-49575",
+        "license_plate": "65A-291.55",
+        "slot_id": "A07",
+        "entry_time": "2026-08-27 17:05:55",
+        "checkout_time": "2026-08-27 17:07:31",
+        "parked_hours": 0.03,
+        "fee_raw": 20000,
+        "fee_encrypted": "gAAAAABqkAxj1UkpVVvPYSX0cazoOctfB28Mk2LNUtnlIVVedvLcyDZOE7kf4QnmfXzFnNfhdED0jGzRXMByfadMkJ_5LaW5TA==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-31322",
+        "license_plate": "62A-830.26",
+        "slot_id": "A04",
+        "entry_time": "2026-08-27 17:05:58",
+        "checkout_time": "2026-09-11 20:01:43",
+        "parked_hours": 362.93,
+        "fee_raw": 4355160.0,
+        "fee_encrypted": "gAAAAABqo_u34PnF8BkeztD_RfYTFFLhURNcDdyVtN9PiN6TDoBBOQ6xHgjCnJvD5ikCPlowkfZ0E-AG3zlyUwKmva7JjXZhrw==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-77604",
+        "license_plate": "63A-694.41",
+        "slot_id": "A03",
+        "entry_time": "2026-09-11 20:02:14",
+        "checkout_time": "2026-09-11 20:02:19",
+        "parked_hours": 0.0,
+        "fee_raw": 0,
+        "fee_encrypted": "gAAAAABqo_vbb1Wpe1bI5o485ubfPM1FKAQPeBse6HChoAm7Cr1pF-RcC0zoKvP53un2uL7xXb34STf1ItgivhT7nepmpz0RlA==",
+        "is_monthly": true
+    },
+    {
+        "ticket_code": "TK-35197",
+        "license_plate": "20A-945.24",
+        "slot_id": "A01",
+        "entry_time": "2026-09-11 20:02:00",
+        "checkout_time": "2026-09-11 20:06:45",
+        "parked_hours": 0.08,
+        "fee_raw": 12000.0,
+        "fee_encrypted": "gAAAAABqo_zleeETHEvyQnVMoSZno_2TQcQGXHKoNWxFJsTrbA9RgyPzDllN78erRRwPKGqCV4WA7wooFvpdnsSu4-ZJilOdWw==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-63060",
+        "license_plate": "99A-648.55",
+        "slot_id": "A06",
+        "entry_time": "2026-09-11 20:01:56",
+        "checkout_time": "2026-09-11 20:06:51",
+        "parked_hours": 0.08,
+        "fee_raw": 30000,
+        "fee_encrypted": "gAAAAABqo_zr5TY2Zphs2yvle1YcMuPU9j6GLOKOxc8dcIxqAoMYY4n44zkqc8r2ZLhjHCi9tZtYAXMGub1C6wXNryBFRexz_A==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-12817",
+        "license_plate": "63A-955.95",
+        "slot_id": "A04",
+        "entry_time": "2026-09-11 20:07:38",
+        "checkout_time": "2026-09-18 21:52:40",
+        "parked_hours": 169.75,
+        "fee_raw": 3395000.0,
+        "fee_encrypted": "gAAAAABqrVA4bCy7xzxHLCrIXAG_rVp8zBkGN-8wg89WXamIw10iWMSuBGOuV6gA92QF-cwierm8bL7l-iM2m5jvgxAEt6cwwQ==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-86268",
+        "license_plate": "40A-417.72",
+        "slot_id": "A07",
+        "entry_time": "2026-09-11 20:02:02",
+        "checkout_time": "2026-10-07 08:04:32",
+        "parked_hours": 612.04,
+        "fee_raw": 12240800.0,
+        "fee_encrypted": "gAAAAABqxZqgr2ylCQvsyAu8V56L972_r5tWzkANZ1AzSl4ZhFWbpuOqYxpY5CJ_2ft_Znbrm5N-dRee0mjQYS-NSAYmd6QDGA==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-43078",
+        "license_plate": "17A-658.71",
+        "slot_id": "A08",
+        "entry_time": "2026-09-11 20:06:40",
+        "checkout_time": "2026-10-07 08:04:43",
+        "parked_hours": 611.97,
+        "fee_raw": 12239400.0,
+        "fee_encrypted": "gAAAAABqxZqrK3bA0hhfi8bJpfqgwm3g66m0O9PAEeifNGoUJJVse4xNl27BzbFGKHgvl2Xau96Gy0Pqo3m0H6DRTllSvax-JA==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-38982",
+        "license_plate": "80A-915.78",
+        "slot_id": "A09",
+        "entry_time": "2026-09-11 20:06:42",
+        "checkout_time": "2026-10-07 08:04:48",
+        "parked_hours": 611.97,
+        "fee_raw": 12239400.0,
+        "fee_encrypted": "gAAAAABqxZqwh3JMOmSqESkyjjibG5B7VmRuTd7kdUgDGHc1RYg6EgWZuhi11E7xcEb_tNbiuP7-PN37IP2xjKoPl8DzFwSDcw==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-28591",
+        "license_plate": "98A-348.86",
+        "slot_id": "A10",
+        "entry_time": "2026-09-11 20:02:05",
+        "checkout_time": "2026-10-07 08:04:51",
+        "parked_hours": 612.05,
+        "fee_raw": 12241000.0,
+        "fee_encrypted": "gAAAAABqxZqzVkn3oAMcHuIw8fHDLlPF9cU9vjjgTpjdadous__HveHOJ3c_kAKyUr2gbCu82VBheRhsqkSzKw5JcQGQjmTcnA==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-56042",
+        "license_plate": "27A-298.70",
+        "slot_id": "A06",
+        "entry_time": "2026-10-07 08:07:49",
+        "checkout_time": "2026-10-07 08:12:55",
+        "parked_hours": 0.09,
+        "fee_raw": 30000,
+        "fee_encrypted": "gAAAAABqxZyXwd8Ii4H2_fCLn6hI9zt7HRQcfzNJM7QvmjL2gobdYrVN-QYNgsDMpWfrRSGWNMbnHHQiraxvNG8otr5UBHk_aQ==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-31544",
+        "license_plate": "70A-901.70",
+        "slot_id": "A03",
+        "entry_time": "2026-10-07 08:10:08",
+        "checkout_time": "2026-10-07 08:16:59",
+        "parked_hours": 0.11,
+        "fee_raw": 12000.0,
+        "fee_encrypted": "gAAAAABqxZ2LS4t4AGKh601wMKSWIypqIm8uR9XWyvYsEBfGi2__NbtzP0xNvjUzG1Ah1f4sdZALX164Z6NSv3bNMT3-sfrm5g==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-13485",
+        "license_plate": "68A-592.75",
+        "slot_id": "A05",
+        "entry_time": "2026-10-07 08:08:40",
+        "checkout_time": "2026-10-07 08:17:29",
+        "parked_hours": 0.15,
+        "fee_raw": 20000,
+        "fee_encrypted": "gAAAAABqxZ2pJwWieLkokFezxILchjszuzMbtYQceBHaaXHqrnXy2AvT6C006KEkHqfFPbcfjScIhKC6Dj3NDGU4ubks7CRbrg==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-52809",
+        "license_plate": "52A-351.26",
+        "slot_id": "A04",
+        "entry_time": "2026-10-07 08:16:46",
+        "checkout_time": "2026-10-07 08:17:38",
+        "parked_hours": 0.01,
+        "fee_raw": 12000.0,
+        "fee_encrypted": "gAAAAABqxZ2yfXpUeeag2erlQUm2TsFRMPXgE5Cp_Pxo1_x4ygH7IyjGI235MPtFX1Sko99BDX-fJlSxUbsAZACtVp4EjILq_g==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-79177",
+        "license_plate": "50A-423.76",
+        "slot_id": "A02",
+        "entry_time": "2026-10-07 08:08:04",
+        "checkout_time": "2026-10-07 08:17:41",
+        "parked_hours": 0.16,
+        "fee_raw": 12000.0,
+        "fee_encrypted": "gAAAAABqxZ219PImlVGLQ-FecROVLNETAkRu_adVb9dFt1MicujMr9VYAQVEvwvnmWi_lL_SE0q4FGj6VxGm1dqnJ1iei6g8Pg==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-74355",
+        "license_plate": "38A-813.17",
+        "slot_id": "A01",
+        "entry_time": "2026-10-07 08:07:31",
+        "checkout_time": "2026-10-07 08:17:44",
+        "parked_hours": 0.17,
+        "fee_raw": 12000.0,
+        "fee_encrypted": "gAAAAABqxZ24TcK7c-rQvDjron0WBjIFUqgWw1czzjAy_Lr954Pr9HAFCbJ6u0MLMEhOOOvWalSuyyVk11CpYOXe_p_28ki36Q==",
+        "is_monthly": false
+    },
+    {
+        "ticket_code": "TK-28089",
+        "license_plate": "53A-790.56",
+        "slot_id": "A01",
+        "entry_time": "2026-10-07 08:18:00",
+        "checkout_time": "2026-10-07 08:18:06",
+        "parked_hours": 0.0,
+        "fee_raw": 0,
+        "fee_encrypted": "gAAAAABqxZ3OwSgSeBdyeSYLkxtC7ych96X7sIBVhaiOR0cV9O71AgyVE5cRwjWraim65quqR9WBQo1voGJscVupD8dylMFweQ==",
+        "is_monthly": true
+    }
+]

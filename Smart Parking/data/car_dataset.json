@@ -1,0 +1,38 @@
+[
+    {
+        "model": "VinFast VF3",
+        "length": 3190,
+        "width": 1679,
+        "label": "MiniCar"
+    },
+    {
+        "model": "Kia Morning",
+        "length": 3595,
+        "width": 1595,
+        "label": "MiniCar"
+    },
+    {
+        "model": "Toyota Vios",
+        "length": 4425,
+        "width": 1730,
+        "label": "StandardCar"
+    },
+    {
+        "model": "Mazda 3",
+        "length": 4660,
+        "width": 1795,
+        "label": "StandardCar"
+    },
+    {
+        "model": "Ford Ranger",
+        "length": 5362,
+        "width": 1918,
+        "label": "LargeCar"
+    },
+    {
+        "model": "Toyota Fortuner",
+        "length": 4795,
+        "width": 1855,
+        "label": "LargeCar"
+    }
+]

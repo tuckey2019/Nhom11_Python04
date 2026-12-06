@@ -1,0 +1,18 @@
+﻿=== BÁO CÁO CA TRỰC: Ca Sáng (06h-14h) (2026-09-11) ===
+
+[1]. DANH SÁCH GIAO DỊCH ĐÃ THANH TOÁN (RỜI BÃI TRONG NGÀY)
+Mã Vé,Biển Số,Vị Trí,Giờ Vào,Giờ Ra,Thời Gian Đỗ (Giờ),Loại Vé,Doanh Thu (VNĐ)
+TK-31322,62A-830.26,A04,2026-08-27 17:05:58,2026-09-11 20:01:43,362.93,Vé Lượt,4355160.0
+TK-77604,63A-694.41,A03,2026-09-11 20:02:14,2026-09-11 20:02:19,0.0,Vé Tháng,0
+TK-35197,20A-945.24,A01,2026-09-11 20:02:00,2026-09-11 20:06:45,0.08,Vé Lượt,12000.0
+TK-63060,99A-648.55,A06,2026-09-11 20:01:56,2026-09-11 20:06:51,0.08,Vé Lượt,30000
+,,,,,,TỔNG THU TRONG NGÀY:,"4,397,160 VNĐ"
+
+
+[2]. DANH SÁCH XE ĐANG TỒN BÃI (CHƯA THANH TOÁN)
+Mã Vé,Biển Số,Vị Trí,Giờ Vào Bãi,Loại Xe,Loại Vé,Trạng Thái
+TK-86268,40A-417.72,A07,2026-09-11 20:02:02,StandardCar,Vé Lượt,Đang đỗ (Chờ thanh toán)
+TK-43078,17A-658.71,A08,2026-09-11 20:06:40,StandardCar,Vé Lượt,Đang đỗ (Chờ thanh toán)
+TK-38982,80A-915.78,A09,2026-09-11 20:06:42,StandardCar,Vé Lượt,Đang đỗ (Chờ thanh toán)
+TK-28591,98A-348.86,A10,2026-09-11 20:02:05,StandardCar,Vé Lượt,Đang đỗ (Chờ thanh toán)
+,,,,,TỔNG SỐ XE TỒN:,4 xe

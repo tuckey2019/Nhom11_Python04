@@ -1,0 +1,309 @@
+{
+    "A01": {
+        "slot_id": "A01",
+        "slot_type": "compact",
+        "is_occupied": true,
+        "vehicle_info": {
+            "ticket_code": "TK-50304",
+            "license_plate": "89A-987.45",
+            "owner_name": "Khách vãng lai",
+            "entry_time": "2026-08-24 17:31:06",
+            "vehicle_type": "MiniCar"
+        }
+    },
+    "A02": {
+        "slot_id": "A02",
+        "slot_type": "compact",
+        "is_occupied": false
+    },
+    "A03": {
+        "slot_id": "A03",
+        "slot_type": "compact",
+        "is_occupied": false
+    },
+    "A04": {
+        "slot_id": "A04",
+        "slot_type": "compact",
+        "is_occupied": false
+    },
+    "A05": {
+        "slot_id": "A05",
+        "slot_type": "compact",
+        "is_occupied": false
+    },
+    "A06": {
+        "slot_id": "A06",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A07": {
+        "slot_id": "A07",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A08": {
+        "slot_id": "A08",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A09": {
+        "slot_id": "A09",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A10": {
+        "slot_id": "A10",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A11": {
+        "slot_id": "A11",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A12": {
+        "slot_id": "A12",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A13": {
+        "slot_id": "A13",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A14": {
+        "slot_id": "A14",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A15": {
+        "slot_id": "A15",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A16": {
+        "slot_id": "A16",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A17": {
+        "slot_id": "A17",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A18": {
+        "slot_id": "A18",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A19": {
+        "slot_id": "A19",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "A20": {
+        "slot_id": "A20",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B01": {
+        "slot_id": "B01",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "B02": {
+        "slot_id": "B02",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "B03": {
+        "slot_id": "B03",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "B04": {
+        "slot_id": "B04",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "B05": {
+        "slot_id": "B05",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "B06": {
+        "slot_id": "B06",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B07": {
+        "slot_id": "B07",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B08": {
+        "slot_id": "B08",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B09": {
+        "slot_id": "B09",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B10": {
+        "slot_id": "B10",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B11": {
+        "slot_id": "B11",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B12": {
+        "slot_id": "B12",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B13": {
+        "slot_id": "B13",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B14": {
+        "slot_id": "B14",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B15": {
+        "slot_id": "B15",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B16": {
+        "slot_id": "B16",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B17": {
+        "slot_id": "B17",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B18": {
+        "slot_id": "B18",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B19": {
+        "slot_id": "B19",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "B20": {
+        "slot_id": "B20",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C01": {
+        "slot_id": "C01",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "C02": {
+        "slot_id": "C02",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "C03": {
+        "slot_id": "C03",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "C04": {
+        "slot_id": "C04",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "C05": {
+        "slot_id": "C05",
+        "slot_type": "vip",
+        "is_occupied": false
+    },
+    "C06": {
+        "slot_id": "C06",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C07": {
+        "slot_id": "C07",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C08": {
+        "slot_id": "C08",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C09": {
+        "slot_id": "C09",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C10": {
+        "slot_id": "C10",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C11": {
+        "slot_id": "C11",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C12": {
+        "slot_id": "C12",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C13": {
+        "slot_id": "C13",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C14": {
+        "slot_id": "C14",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C15": {
+        "slot_id": "C15",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C16": {
+        "slot_id": "C16",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C17": {
+        "slot_id": "C17",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C18": {
+        "slot_id": "C18",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C19": {
+        "slot_id": "C19",
+        "slot_type": "standard",
+        "is_occupied": false
+    },
+    "C20": {
+        "slot_id": "C20",
+        "slot_type": "standard",
+        "is_occupied": false
+    }
+}

@@ -1,0 +1,194 @@
+{
+    "A01": {
+        "is_occupied": false
+    },
+    "A02": {
+        "is_occupied": false
+    },
+    "A03": {
+        "is_occupied": false
+    },
+    "A04": {
+        "is_occupied": false
+    },
+    "A05": {
+        "is_occupied": false
+    },
+    "A06": {
+        "is_occupied": true,
+        "vehicle": {
+            "license_plate": "38A-445.84",
+            "vehicle_type": "LargeCar",
+            "ticket_code": "TK-29656",
+            "entry_time": "2026-10-07 08:17:04"
+        }
+    },
+    "A07": {
+        "is_occupied": true,
+        "vehicle": {
+            "license_plate": "14A-875.46",
+            "vehicle_type": "StandardCar",
+            "ticket_code": "TK-19753",
+            "entry_time": "2026-10-07 08:17:09"
+        }
+    },
+    "A08": {
+        "is_occupied": false
+    },
+    "A09": {
+        "is_occupied": false
+    },
+    "A10": {
+        "is_occupied": false
+    },
+    "A11": {
+        "is_occupied": false
+    },
+    "A12": {
+        "is_occupied": false
+    },
+    "A13": {
+        "is_occupied": false
+    },
+    "A14": {
+        "is_occupied": false
+    },
+    "A15": {
+        "is_occupied": false
+    },
+    "A16": {
+        "is_occupied": false
+    },
+    "A17": {
+        "is_occupied": false
+    },
+    "A18": {
+        "is_occupied": false
+    },
+    "A19": {
+        "is_occupied": false
+    },
+    "A20": {
+        "is_occupied": false
+    },
+    "B01": {
+        "is_occupied": false
+    },
+    "B02": {
+        "is_occupied": false
+    },
+    "B03": {
+        "is_occupied": false
+    },
+    "B04": {
+        "is_occupied": false
+    },
+    "B05": {
+        "is_occupied": false
+    },
+    "B06": {
+        "is_occupied": false
+    },
+    "B07": {
+        "is_occupied": false
+    },
+    "B08": {
+        "is_occupied": false
+    },
+    "B09": {
+        "is_occupied": false
+    },
+    "B10": {
+        "is_occupied": false
+    },
+    "B11": {
+        "is_occupied": false
+    },
+    "B12": {
+        "is_occupied": false
+    },
+    "B13": {
+        "is_occupied": false
+    },
+    "B14": {
+        "is_occupied": false
+    },
+    "B15": {
+        "is_occupied": false
+    },
+    "B16": {
+        "is_occupied": false
+    },
+    "B17": {
+        "is_occupied": false
+    },
+    "B18": {
+        "is_occupied": false
+    },
+    "B19": {
+        "is_occupied": false
+    },
+    "B20": {
+        "is_occupied": false
+    },
+    "C01": {
+        "is_occupied": false
+    },
+    "C02": {
+        "is_occupied": false
+    },
+    "C03": {
+        "is_occupied": false
+    },
+    "C04": {
+        "is_occupied": false
+    },
+    "C05": {
+        "is_occupied": false
+    },
+    "C06": {
+        "is_occupied": false
+    },
+    "C07": {
+        "is_occupied": false
+    },
+    "C08": {
+        "is_occupied": false
+    },
+    "C09": {
+        "is_occupied": false
+    },
+    "C10": {
+        "is_occupied": false
+    },
+    "C11": {
+        "is_occupied": false
+    },
+    "C12": {
+        "is_occupied": false
+    },
+    "C13": {
+        "is_occupied": false
+    },
+    "C14": {
+        "is_occupied": false
+    },
+    "C15": {
+        "is_occupied": false
+    },
+    "C16": {
+        "is_occupied": false
+    },
+    "C17": {
+        "is_occupied": false
+    },
+    "C18": {
+        "is_occupied": false
+    },
+    "C19": {
+        "is_occupied": false
+    },
+    "C20": {
+        "is_occupied": false
+    }
+}
