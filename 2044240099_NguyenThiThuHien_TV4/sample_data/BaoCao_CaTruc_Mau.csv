@@ -1,0 +1,29 @@
+﻿=== BÁO CÁO DOANH THU CA TRỰC: Ca Sáng (06h-14h) (2026-12-14) ===
+Mã Báo Cáo:,BC-20261214-SANG-1080
+Người Lập Báo Cáo:,nv123
+Ca Làm Việc:,Ca Sáng (06h-14h)
+Ngày Báo Cáo:,2026-12-14
+Thời Gian Xuất:,2026-12-14 12:57:53
+Tổng Doanh Thu Ca:,"142,000 VNĐ"
+
+[1]. DANH SÁCH GIAO DỊCH ĐÃ THANH TOÁN (RỜI BÃI TRONG NGÀY)
+Mã Vé,Biển Số,Vị Trí,Giờ Vào,Giờ Ra,Thời Gian Đỗ (Giờ),Loại Vé,Doanh Thu (VNĐ)
+TK-31069,59P1-888.12,SA_03,2026-12-14 10:57:52,2026-12-14 12:57:53,2.0,Vé Lượt,6000.0
+TK-78257,51A-888.24,B1_08,2026-12-14 10:57:52,2026-12-14 12:57:53,2.0,Vé Lượt,40000.0
+TK-67841,30H-888.99,B1_02,2026-12-14 10:57:52,2026-12-14 12:57:53,2.0,Vé Lượt,96000.0
+,,,,,,TỔNG THU TRONG NGÀY:,"142,000 VNĐ"
+
+
+[2]. DANH SÁCH XE ĐANG TỒN BÃI (CHƯA THANH TOÁN)
+Mã Vé,Biển Số,Vị Trí Ô Đỗ,Giờ Vào Bãi,Loại Xe,Loại Vé,Trạng Thái
+TK-72110,59P3-647.54,SA_01 (Ngoai San - San Xe May),2026-10-28 10:47:57,Xe máy,Vé Lượt,Đang đỗ
+TK-81430,59P8-395.42,SA_02 (Ngoai San - San Xe May),2026-10-28 10:48:14,Xe máy,Vé Lượt,Đang đỗ
+TK-27385,85A-459.10,B1_01 (Tang Ham - Ham O To B1),2026-10-28 10:48:06,Xe sang VIP,Vé Lượt,Đang đỗ
+TK-97107,21A-475.62,B1_06 (Tang Ham - Ham O To B1),2026-10-28 10:48:26,Ô tô con,Vé Lượt,Đang đỗ
+TK-90333,80A-269.93,B1_07 (Tang Ham - Ham O To B1),2026-10-28 10:48:33,Ô tô con,Vé Lượt,Đang đỗ
+,,,,,TỔNG SỐ XE TỒN:,5 xe
+
+
+=== CHỮ KÝ SỐ XÁC THỰC BẢO MẬT (CHỐNG GIAN LẬN SỬA FILE CSV) ===
+Mã chữ ký số HMAC-SHA256:,119FEB4DD42E7683E1EA27523E46D43E7EDA6660EA010D8F5991C9F0E2341FAE
+Lưu ý an toàn:,Mọi hành vi mở file sửa đổi số tiền hoặc biển số sẽ làm sai lệch chữ ký số và bị hệ thống phát hiện ngay lập tức.
