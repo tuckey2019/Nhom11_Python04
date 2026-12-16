@@ -1,0 +1,310 @@
+[2026-08-23 22:35:02] Xe 29A-111.11 (Loại: MiniCar) nhập bãi -> Ô A01
+[2026-08-23 22:35:02] Xe 51F-999.99 (Loại: LargeCar) nhập bãi -> Ô C10
+[2026-08-23 22:35:02] Xe 29A-111.11 rời bãi. Thu: 36000.0 VNĐ
+[2026-08-23 22:35:02] Xe 51F-999.99 rời bãi. Thu: 90000 VNĐ
+[2026-08-23 22:52:12] Xe 97A-877.91 (Loại: MiniCar) nhập bãi -> Ô A02
+[2026-08-23 22:52:52] Xe 56A-694.41 (Loại: StandardCar) nhập bãi -> Ô A14
+[2026-08-23 22:57:18] Xe 57A-905.18 (Loại: StandardCar) nhập bãi -> Ô A08
+[2026-08-23 22:57:30] Xe 57A-905.18 rời bãi. Thu: 60000.0 VNĐ
+[2026-08-23 23:03:39] Xe 19A-419.93 (Loại: LargeCar) nhập bãi -> Ô A20
+[2026-08-23 23:03:51] Xe 19A-419.93 rời bãi. Thu: 30000 VNĐ
+[2026-08-23 23:07:03] Xe 73A-860.24 (Loại: StandardCar) nhập bãi -> Ô A09
+[2026-08-23 23:07:16] Xe 73A-860.24 rời bãi. Thu: 20000 VNĐ
+[2026-08-23 23:22:35] Xe 73A-250.68 nhập bãi -> Ô A06
+[2026-08-23 23:22:45] Xe 89A-115.20 nhập bãi -> Ô A07
+[2026-08-23 23:22:53] Xe 98A-954.42 nhập bãi -> Ô A01
+[2026-08-23 23:23:14] Xe 56G-123954 nhập bãi -> Ô A08
+[2026-08-24 11:20:23] Xe 32A-824.42 nhập bãi -> Ô A06
+[2026-08-24 11:20:39] Xe 99A-247.41 nhập bãi -> Ô A08
+[2026-08-24 11:20:59] Xe 93A-320.39 nhập bãi -> Ô A15
+[2026-08-24 11:21:23] Xe 93A-320.39 rời bãi. Thu: 20000 VNĐ
+[2026-08-24 11:26:17] Xe 74A-488.40 nhập bãi -> Ô A09
+[2026-08-24 11:26:23] Xe 74A-488.40 rời bãi. Thu: 0 VNĐ
+[2026-08-24 11:42:54] Xe 41A-872.51 nhập bãi -> Ô A06
+[2026-08-24 11:43:15] Xe 41A-872.51 rời bãi. Thu: 20000 VNĐ
+[2026-08-24 11:50:52] Xe 18A-937.49 nhập bãi -> Ô A14
+[2026-08-24 17:30:46] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:31:06] Xe 89A-987.45 nhập bãi -> Ô A01
+[2026-08-24 17:31:09] Xe 72A-796.43 nhập bãi -> Ô A02
+[2026-08-24 17:31:11] Xe 81A-667.11 nhập bãi -> Ô A06
+[2026-08-24 17:31:13] Xe 96A-310.38 nhập bãi -> Ô A07
+[2026-08-24 17:31:16] Xe 79A-227.92 nhập bãi -> Ô A08
+[2026-08-24 17:31:18] Xe 12A-919.51 nhập bãi -> Ô A09
+[2026-08-24 17:31:21] Xe 92A-607.24 nhập bãi -> Ô A03
+[2026-08-24 17:31:23] Xe 34A-935.28 nhập bãi -> Ô A04
+[2026-08-24 17:31:25] Xe 46A-745.99 nhập bãi -> Ô A10
+[2026-08-24 17:31:30] Xe 85A-311.47 nhập bãi -> Ô A05
+[2026-08-24 17:31:32] Xe 94A-852.34 nhập bãi -> Ô A11
+[2026-08-24 17:31:34] Xe 97A-478.95 nhập bãi -> Ô A12
+[2026-08-24 17:31:36] Xe 34A-297.73 nhập bãi -> Ô A13
+[2026-08-24 17:31:38] Xe 30A-250.95 nhập bãi -> Ô A14
+[2026-08-24 17:31:41] Xe 78A-871.34 nhập bãi -> Ô A15
+[2026-08-24 17:31:43] Xe 45A-563.34 nhập bãi -> Ô A16
+[2026-08-24 17:31:46] Xe 50A-863.32 nhập bãi -> Ô A17
+[2026-08-24 17:31:48] Xe 12A-238.38 nhập bãi -> Ô A18
+[2026-08-24 17:31:50] Xe 80A-961.10 nhập bãi -> Ô A19
+[2026-08-24 17:31:52] Xe 72A-793.78 nhập bãi -> Ô A20
+[2026-08-24 17:32:21] Xe 34A-935.28 rời bãi. Thu: 12000.0 VNĐ
+[2026-08-24 17:32:34] Xe 22A-202.35 nhập bãi -> Ô B06
+[2026-08-24 17:33:34] Xe 22A-202.35 rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:33:50] Xe 30A-137.53 nhập bãi -> Ô A04
+[2026-08-24 17:34:00] Xe 12A-919.51 rời bãi. Thu: 30000 VNĐ
+[2026-08-24 17:34:05] Xe 46A-745.99 rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:38] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:39] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:40] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:41] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:42] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:43] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:44] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:51] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:53] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:55] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:56] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:58] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:37:58] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:38:00] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:38:00] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:38:07] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:38:08] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:38:11] Xe UNKNOWN rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:46:44] Xe 61A-136.87 nhập bãi -> Ô A06
+[2026-08-24 17:46:50] Xe 61A-136.87 rời bãi. Thu: 30000 VNĐ
+[2026-08-24 17:47:00] Xe 51A-964.18 nhập bãi -> Ô A06
+[2026-08-24 17:47:04] Xe 51A-964.18 rời bãi. Thu: 20000 VNĐ
+[2026-08-24 17:49:27] Xe 85A-443.67 nhập bãi -> Ô A01
+[2026-08-24 17:51:16] Xe 85A-443.67 rời bãi. Thu: 12000.0 VNĐ
+[2026-08-24 17:52:55] Xe 87A-826.96 nhập bãi -> Ô A07
+[2026-08-24 17:53:02] Xe 68A-429.60 nhập bãi -> Ô A05
+[2026-08-24 17:53:08] Xe 53A-726.51 nhập bãi -> Ô A09
+[2026-08-24 17:53:14] Xe 66A-227.78 nhập bãi -> Ô A01
+[2026-08-24 17:53:31] Xe 53A-199.70 nhập bãi -> Ô A06
+[2026-08-24 17:53:41] Xe 45A-505.86 nhập bãi -> Ô A08
+[2026-08-24 17:53:45] Xe 67A-960.34 nhập bãi -> Ô A03
+[2026-08-24 17:53:52] Xe 67A-960.34 rời bãi. Thu: 12000.0 VNĐ
+[2026-08-25 18:46:03] Xe 66A-227.78 rời bãi. Thu: 298560.0 VNĐ
+[2026-08-27 16:50:34] Xe 68A-429.60 rời bãi. Thu: 2128800.0 VNĐ
+[2026-08-27 16:59:41] Xe 96A-808.61 nhập bãi -> Ô A10
+[2026-08-27 16:59:43] Xe 81A-436.86 nhập bãi -> Ô A01
+[2026-08-27 16:59:48] Xe 81A-436.86 rời bãi. Thu: 12000.0 VNĐ
+[2026-08-27 17:05:53] Xe 57A-480.56 nhập bãi -> Ô A06
+[2026-08-27 17:05:55] Xe 65A-291.55 nhập bãi -> Ô A07
+[2026-08-27 17:05:58] Xe 62A-830.26 nhập bãi -> Ô A04
+[2026-08-27 17:07:26] Xe 57A-480.56 rời bãi. Thu: 20000 VNĐ
+[2026-08-27 17:07:31] Xe 65A-291.55 rời bãi. Thu: 20000 VNĐ
+[2026-09-11 20:01:43] Xe 62A-830.26 rời bãi. Thu: 4355160.0 VNĐ
+[2026-09-11 20:01:56] Xe 99A-648.55 nhập bãi -> Ô A06
+[2026-09-11 20:02:00] Xe 20A-945.24 nhập bãi -> Ô A01
+[2026-09-11 20:02:02] Xe 40A-417.72 nhập bãi -> Ô A07
+[2026-09-11 20:02:05] Xe 98A-348.86 nhập bãi -> Ô A10
+[2026-09-11 20:02:14] Xe 63A-694.41 nhập bãi -> Ô A03
+[2026-09-11 20:02:19] Xe 63A-694.41 rời bãi. Thu: 0 VNĐ
+[2026-09-11 20:06:40] Xe 17A-658.71 nhập bãi -> Ô A08
+[2026-09-11 20:06:42] Xe 80A-915.78 nhập bãi -> Ô A09
+[2026-09-11 20:06:45] Xe 20A-945.24 rời bãi. Thu: 12000.0 VNĐ
+[2026-09-11 20:06:51] Xe 99A-648.55 rời bãi. Thu: 30000 VNĐ
+[2026-09-11 20:07:38] Xe 63A-955.95 nhập bãi -> Ô A04
+[2026-09-18 21:52:40] Xe 63A-955.95 rời bãi. Thu: 3395000.0 VNĐ
+[2026-10-07 08:04:32] Xe 40A-417.72 rời bãi. Thu: 12240800.0 VNĐ
+[2026-10-07 08:04:43] Xe 17A-658.71 rời bãi. Thu: 12239400.0 VNĐ
+[2026-10-07 08:04:48] Xe 80A-915.78 rời bãi. Thu: 12239400.0 VNĐ
+[2026-10-07 08:04:51] Xe 98A-348.86 rời bãi. Thu: 12241000.0 VNĐ
+[2026-10-07 08:07:31] Xe 38A-813.17 nhập bãi -> Ô A01
+[2026-10-07 08:07:49] Xe 27A-298.70 nhập bãi -> Ô A06
+[2026-10-07 08:08:04] Xe 50A-423.76 nhập bãi -> Ô A02
+[2026-10-07 08:08:40] Xe 68A-592.75 nhập bãi -> Ô A05
+[2026-10-07 08:10:08] Xe 70A-901.70 nhập bãi -> Ô A03
+[2026-10-07 08:12:55] Xe 27A-298.70 rời bãi. Thu: 30000 VNĐ
+[2026-10-07 08:16:46] Xe 52A-351.26 nhập bãi -> Ô A04
+[2026-10-07 08:16:59] Xe 70A-901.70 rời bãi. Thu: 12000.0 VNĐ
+[2026-10-07 08:17:04] Xe 38A-445.84 nhập bãi -> Ô A06
+[2026-10-07 08:17:09] Xe 14A-875.46 nhập bãi -> Ô A07
+[2026-10-07 08:17:29] Xe 68A-592.75 rời bãi. Thu: 20000 VNĐ
+[2026-10-07 08:17:38] Xe 52A-351.26 rời bãi. Thu: 12000.0 VNĐ
+[2026-10-07 08:17:41] Xe 50A-423.76 rời bãi. Thu: 12000.0 VNĐ
+[2026-10-07 08:17:44] Xe 38A-813.17 rời bãi. Thu: 12000.0 VNĐ
+[2026-10-07 08:18:00] Xe 53A-790.56 nhập bãi -> Ô A01
+[2026-10-07 08:18:06] Xe 53A-790.56 rời bãi. Thu: 0 VNĐ
+[2026-10-27 07:35:40] Xe 38A-445.84 rời bãi. Thu: 14379300.0 VNĐ
+[2026-10-27 07:35:45] Xe 14A-875.46 rời bãi. Thu: 9586200.0 VNĐ
+[2026-10-27 09:35:45] Xe 20A-873.35 nhập bãi -> Ô SA_07 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 09:37:32] Xe 53A-674.75 nhập bãi -> Ô SA_08 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 09:37:37] Xe 69A-980.19 nhập bãi -> Ô SA_01 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 09:37:57] Xe 69A-980.19 rời bãi từ ô SA_01. Thu: 12000.0 VNĐ
+[2026-10-27 09:38:00] Xe 41A-999.88 rời bãi từ ô SA_06. Thu: 20000 VNĐ
+[2026-10-27 09:38:03] Xe 20A-873.35 rời bãi từ ô SA_07. Thu: 5000 VNĐ
+[2026-10-27 09:38:53] Xe 75A-839.90 nhập bãi -> Ô SA_01 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 09:38:56] Xe 38A-902.52 nhập bãi -> Ô SA_02 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 09:38:58] Xe 23A-750.22 nhập bãi -> Ô SA_03 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 09:39:04] Xe 53A-674.75 rời bãi từ ô SA_08. Thu: 0 VNĐ
+[2026-10-27 09:39:11] Xe 75A-839.90 rời bãi từ ô SA_01. Thu: 12000.0 VNĐ
+[2026-10-27 09:39:14] Xe 38A-902.52 rời bãi từ ô SA_02. Thu: 12000.0 VNĐ
+[2026-10-27 09:39:16] Xe 23A-750.22 rời bãi từ ô SA_03. Thu: 12000.0 VNĐ
+[2026-10-27 10:04:05] Xe 41A-444.44 nhập bãi -> Ô SA_01 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 10:04:05] Xe 41A-444.44 rời bãi từ ô SA_01. Thu: 14000 VNĐ (Giảm giá: 6000 VNĐ)
+[2026-10-27 10:09:22] Xe 41A-444.44 nhập bãi -> Ô SA_01 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 10:09:22] Xe 41A-444.44 rời bãi từ ô SA_01. Thu: 14000 VNĐ (Giảm giá: 6000 VNĐ)
+[2026-10-27 10:12:45] Xe 44A-296.19 nhập bãi -> Ô SA_01 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 10:21:51] Xe 51G-999.88 nhập bãi -> Ô SA_02 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 10:21:51] Xe 51G-999.88 rời bãi từ ô SA_02. Thu: 20000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-27 10:24:19] Xe 44A-296.19 rời bãi từ ô SA_01. Thu: 12000.0 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-27 10:32:10] Xe 74A-446.72 nhập bãi -> Ô SA_06 (🌳 Ngoài Sân - Sân Khu A)
+[2026-10-27 10:32:18] Xe 91A-845.94 nhập bãi -> Ô SB_01 (🌳 Ngoài Sân - Sân Khu B)
+[2026-10-27 10:32:25] Xe 34A-795.94 nhập bãi -> Ô T1_06 (🏢 Nhà Tầng - Tầng 1)
+[2026-10-27 18:22:09] Xe 74A-446.72 rời bãi từ ô SA_06. Thu: 156600.0 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-27 20:05:23] Xe 51A-100.12 vao bai -> O B1_06 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-101.12 vao bai -> O B1_07 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-102.12 vao bai -> O B1_08 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-103.12 vao bai -> O B1_09 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-104.12 vao bai -> O B1_10 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-105.12 vao bai -> O B1_11 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-106.12 vao bai -> O B1_12 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-107.12 vao bai -> O B1_13 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-108.12 vao bai -> O B1_14 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-109.12 vao bai -> O B1_15 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-110.12 vao bai -> O B1_16 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-111.12 vao bai -> O B1_17 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-112.12 vao bai -> O B1_18 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-113.12 vao bai -> O B1_19 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-114.12 vao bai -> O B1_20 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-115.12 vao bai -> O B2_06 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-116.12 vao bai -> O B2_07 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-117.12 vao bai -> O B2_08 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-118.12 vao bai -> O B2_09 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-119.12 vao bai -> O B2_10 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-120.12 vao bai -> O B2_11 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-121.12 vao bai -> O B2_12 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-122.12 vao bai -> O B2_13 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-123.12 vao bai -> O B2_14 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-124.12 vao bai -> O B2_15 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-125.12 vao bai -> O B2_16 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-126.12 vao bai -> O B2_17 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-127.12 vao bai -> O B2_18 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-128.12 vao bai -> O B2_19 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-129.12 vao bai -> O B2_20 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-130.12 vao bai -> O B3_06 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-131.12 vao bai -> O B3_07 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-132.12 vao bai -> O B3_08 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-133.12 vao bai -> O B3_09 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-134.12 vao bai -> O B3_10 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-135.12 vao bai -> O B3_11 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-136.12 vao bai -> O B3_12 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-137.12 vao bai -> O B3_13 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-138.12 vao bai -> O B3_14 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-139.12 vao bai -> O B3_15 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-140.12 vao bai -> O B3_16 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-141.12 vao bai -> O B3_17 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-142.12 vao bai -> O B3_18 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-143.12 vao bai -> O B3_19 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-144.12 vao bai -> O B3_20 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-145.12 vao bai -> O SB_06 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-146.12 vao bai -> O SB_07 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-147.12 vao bai -> O SB_08 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-148.12 vao bai -> O SB_09 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-149.12 vao bai -> O SB_10 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-150.12 vao bai -> O SB_11 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-151.12 vao bai -> O SB_12 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-152.12 vao bai -> O SB_13 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-153.12 vao bai -> O SB_14 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-154.12 vao bai -> O SB_15 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-155.12 vao bai -> O B2_01 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-156.12 vao bai -> O B2_02 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-157.12 vao bai -> O B2_03 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-158.12 vao bai -> O B2_04 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-159.12 vao bai -> O B2_05 (Tang Ham - Ham O To B2)
+[2026-10-27 20:05:23] Xe 51A-160.12 vao bai -> O B3_01 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-161.12 vao bai -> O B3_02 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-162.12 vao bai -> O B3_03 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-163.12 vao bai -> O B3_04 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-164.12 vao bai -> O B3_05 (Tang Ham - Ham O To B3)
+[2026-10-27 20:05:23] Xe 51A-165.12 vao bai -> O SB_01 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-166.12 vao bai -> O SB_02 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-167.12 vao bai -> O SB_03 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-168.12 vao bai -> O SB_04 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-169.12 vao bai -> O SB_05 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-170.12 vao bai -> O SB_16 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-171.12 vao bai -> O SB_17 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-172.12 vao bai -> O SB_18 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-173.12 vao bai -> O SB_19 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-174.12 vao bai -> O SB_20 (Ngoai San - San O To)
+[2026-10-27 20:05:23] Xe 51A-999.00 vao bai -> O B1_01 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-999.01 vao bai -> O B1_02 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-999.02 vao bai -> O B1_03 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-999.03 vao bai -> O B1_04 (Tang Ham - Ham O To B1)
+[2026-10-27 20:05:23] Xe 51A-999.04 vao bai -> O B1_05 (Tang Ham - Ham O To B1)
+[2026-10-27 20:14:40] Xe 51A-999.99 vao bai -> O B1_01 (Tang Ham - Ham O To B1)
+[2026-10-27 22:15:18] Xe 51A-888.88 vao bai -> O B1_01 (Tang Ham - Ham O To B1)
+[2026-10-27 22:15:18] Xe 51A-888.88 roi bai tu o B1_01. Thu: 48000.0 VND (Giam gia: 0 VND)
+[2026-10-27 23:12:04] Xe 51A-111.22 vao bai -> O B1_06 (Tang Ham - Ham O To B1)
+[2026-10-27 23:12:04] Dang ky ve thang cho xe 51A-111.22 (Han den: 2026-11-26)
+[2026-10-27 23:57:43] Xe 59P5-385.72 vao bai -> O SA_01 (Ngoai San - San Xe May)
+[2026-10-27 23:57:47] Xe 90A-803.76 vao bai -> O B1_06 (Tang Ham - Ham O To B1)
+[2026-10-27 23:58:20] Gia han ve thang xe 51A-111.22 them 30 ngay (Han moi: 2026-12-26)
+[2026-10-27 23:58:56] Xe 59P5-385.72 roi bai tu o SA_01. Thu: 3000 VND (Giam gia: 0 VND)
+[2026-10-28 00:16:24] Xe 59P9-717.78 vao bai -> O SA_01 (Ngoai San - San Xe May)
+[2026-10-28 00:16:28] Xe 59P4-215.93 vao bai -> O SA_02 (Ngoai San - San Xe May)
+[2026-10-28 00:18:07] Xe 59P2-954.90 vao bai -> O SA_03 (Ngoai San - San Xe May)
+[2026-10-28 00:18:50] Xe 46A-383.43 vao bai -> O B1_07 (Tang Ham - Ham O To B1)
+[2026-10-28 00:19:31] Xe 46A-383.43 roi bai tu o B1_07. Thu: 20000 VND (Giam gia: 0 VND)
+[2026-10-28 00:20:20] Xe 59P2-954.90 roi bai tu o SA_03. Thu: 3000 VND (Giam gia: 0 VND)
+[2026-10-28 00:20:24] Xe 59P4-215.93 roi bai tu o SA_02. Thu: 3000 VND (Giam gia: 0 VND)
+[2026-10-28 00:20:48] Dang ky ve thang cho xe 43A-342.57 (Han den: 2026-11-27)
+[2026-10-28 00:24:24] Xe 59P9-717.78 roi bai tu o SA_01. Thu: 3000 VND (Giam gia: 0 VND)
+[2026-10-28 00:24:29] Xe 90A-803.76 roi bai tu o B1_06. Thu: 20000 VND (Giam gia: 0 VND)
+[2026-10-28 00:38:19] Xe 51A-999.99 vào bãi -> Ô B1_06 (Tang Ham - Ham O To B1)
+[2026-10-28 00:38:30] Xe 51A-999.99 vào bãi -> Ô B1_07 (Tang Ham - Ham O To B1)
+[2026-10-28 00:38:30] Xe 51A-999.99 rời bãi từ ô B1_07. Thu: 20,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 00:38:36] Xe 51A-999.99 vào bãi -> Ô B1_07 (Tang Ham - Ham O To B1)
+[2026-10-28 00:38:36] Xe 51A-999.99 rời bãi từ ô B1_07. Thu: 20,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 00:59:24] Xe 59P9-717.78 vào bãi -> Ô SA_01 (Ngoai San - San Xe May)
+[2026-10-28 00:59:24] Xe 59P4-215.93 vào bãi -> Ô SA_02 (Ngoai San - San Xe May)
+[2026-10-28 00:59:24] Xe 59P2-954.90 vào bãi -> Ô SA_03 (Ngoai San - San Xe May)
+[2026-10-28 01:11:57] Xe 51A-999.99 vào bãi -> Ô SB_01 (Ngoai San - San O To)
+[2026-10-28 01:11:57] Xe 51A-999.99 rời bãi từ ô SB_01. Thu: 20,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:24:26] Xe 48A-844.81 vào bãi -> Ô B1_01 (Tang Ham - Ham O To B1)
+[2026-10-28 01:24:52] Xe 85A-390.66 vào bãi -> Ô B1_02 (Tang Ham - Ham O To B1)
+[2026-10-28 01:24:55] Xe 59P5-458.31 vào bãi -> Ô T1_01 (Nha Tang - Tang 1 (Xe May))
+[2026-10-28 01:24:58] Xe 59P6-168.92 vào bãi -> Ô T1_02 (Nha Tang - Tang 1 (Xe May))
+[2026-10-28 01:25:05] Xe 23A-848.16 vào bãi -> Ô B1_03 (Tang Ham - Ham O To B1)
+[2026-10-28 01:25:10] Xe 12A-942.25 vào bãi -> Ô B1_06 (Tang Ham - Ham O To B1)
+[2026-10-28 01:25:22] Xe 59P8-458.56 vào bãi -> Ô T1_03 (Nha Tang - Tang 1 (Xe May))
+[2026-10-28 01:25:36] Xe 59P2-675.49 vào bãi -> Ô B1_07 (Tang Ham - Ham O To B1)
+[2026-10-28 01:26:13] Chỉnh sửa biển số xe tại ô SA_01: 59P9-717.78 -> 59P9-888.88
+[2026-10-28 01:26:57] Xe 48A-844.81 rời bãi từ ô B1_01. Thu: 48,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:27:02] Xe 12A-942.25 rời bãi từ ô B1_06. Thu: 20,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:27:05] Xe 23A-848.16 rời bãi từ ô B1_03. Thu: 48,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:27:14] Xe 59P6-168.92 rời bãi từ ô T1_02. Thu: 3,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:27:37] Xe 59P2-675.49 rời bãi từ ô B1_07. Thu: 15,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:27:41] Xe 59P2-954.90 rời bãi từ ô SA_03. Thu: 3,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:30:34] Xe 51A-111.11 vào bãi -> Ô SB_01 (Ngoai San - San O To)
+[2026-10-28 01:30:34] Xe 51A-111.11 rời bãi từ ô SB_01. Thu: 20,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:32:22] Xe 59P4-215.93 rời bãi từ ô SA_02. Thu: 3,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:32:52] Xe 59P8-458.56 rời bãi từ ô T1_03. Thu: 3,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:32:55] Xe 59P5-458.31 rời bãi từ ô T1_01. Thu: 3,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:32:56] Xe 59P9-717.78 rời bãi từ ô SA_01. Thu: 3,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 01:33:06] Xe 85A-390.66 rời bãi từ ô B1_02. Thu: 48,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-28 10:47:57] Xe 59P3-647.54 vào bãi -> Ô SA_01 (Ngoai San - San Xe May)
+[2026-10-28 10:48:06] Xe 85A-459.10 vào bãi -> Ô B1_01 (Tang Ham - Ham O To B1)
+[2026-10-28 10:48:14] Xe 59P8-395.42 vào bãi -> Ô SA_02 (Ngoai San - San Xe May)
+[2026-10-28 10:48:26] Xe 21A-475.62 vào bãi -> Ô B1_06 (Tang Ham - Ham O To B1)
+[2026-10-28 10:48:33] Xe 80A-269.93 vào bãi -> Ô B1_07 (Tang Ham - Ham O To B1)
+[2026-10-28 11:00:19] Xe 59P2-256.79 vào bãi -> Ô SA_11 (Ngoai San - San Xe May)
+[2026-10-28 11:08:04] Xe 59P2-256.79 rời bãi từ ô SA_11. Thu: 3,500 VNĐ (Giảm giá: 1,500 VNĐ)
+[2026-10-28 11:16:46] Xe 59-TEST-99 rời bãi từ ô SA_14. Thu: 4,000 VNĐ (Giảm giá: 1,000 VNĐ)
+[2026-10-28 11:17:11] Xe 59-TEST-99 rời bãi từ ô SA_14. Thu: 4,000 VNĐ (Giảm giá: 1,000 VNĐ)
+[2026-10-28 11:19:12] Xe 59-RAIN-01 vào bãi -> Ô SA_15 (Ngoai San - San Xe May)
+[2026-10-29 14:34:05] Tài khoản 'staff123' chốt ca và xuất báo cáo CSV [BC-20261029-SANG-1315] cho ca 'Ca Sáng (06:00 - 14:00)'. Doanh thu: 0 đ (0 lượt xe).
+[2026-10-29 14:35:09] Tài khoản 'staff123' chốt ca và xuất báo cáo CSV [BC-20261029-SANG-8725] cho ca 'Ca Sáng (06:00 - 14:00)'. Doanh thu: 0 đ (0 lượt xe).
+[2026-10-29 14:35:46] Xe 51F-888.99 rời bãi từ ô SA_16. Thu: 40,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-10-29 14:35:46] Tài khoản 'staff123' chốt ca và xuất báo cáo CSV [BC-20261029-SANG-8587] cho ca 'Ca Sáng (06:00 - 14:00)'. Doanh thu: 40,000 đ (1 lượt xe).
+[2026-10-29 14:43:20] Tài khoản 'staff123' chốt ca và xuất báo cáo CSV [BC-20261029-SANG-4460] cho ca 'Ca Sáng (06:00 - 14:00)'. Doanh thu: 40,000 đ (1 lượt xe).
+[2026-10-29 14:50:13] Tài khoản 'admin' chốt ca và xuất báo cáo CSV [BC-20261029-SANG-2362] cho ca 'Ca Sáng (06h-14h)'. Doanh thu: 40,000 đ (1 lượt xe).
+[2026-10-29 14:52:15] Tài khoản 'admin' chốt ca và xuất báo cáo CSV [BC-20261029-SANG-9167] cho ca 'Ca Sáng (06h-14h)'. Doanh thu: 40,000 đ (1 lượt xe).
+[2026-12-13 08:11:45] Tài khoản 'staff123' chốt ca và xuất báo cáo CSV [BC-20261213-SANG-7017] cho ca 'Ca Sáng (06:00 - 14:00)'. Doanh thu: 0 đ (0 lượt xe).
+[2026-12-14 12:57:53] Xe 59P1-888.12 vào bãi (Du lieu mau) -> Ô SA_03 (Ngoai San - San Xe May)
+[2026-12-14 12:57:53] Xe 59P1-888.12 rời bãi từ ô SA_03. Thu: 6,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-12-14 12:57:53] Xe 51A-888.24 vào bãi (Du lieu mau) -> Ô B1_08 (Tang Ham - Ham O To B1)
+[2026-12-14 12:57:53] Xe 51A-888.24 rời bãi từ ô B1_08. Thu: 40,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-12-14 12:57:53] Xe 30H-888.99 vào bãi (Du lieu mau) -> Ô B1_02 (Tang Ham - Ham O To B1)
+[2026-12-14 12:57:53] Xe 30H-888.99 rời bãi từ ô B1_02. Thu: 96,000 VNĐ (Giảm giá: 0 VNĐ)
+[2026-12-14 12:57:53] Tài khoản 'nv123' chốt ca và xuất báo cáo CSV [BC-20261214-SANG-1080] cho ca 'Ca Sáng (06h-14h)'. Doanh thu: 142,000 đ (3 lượt xe).
