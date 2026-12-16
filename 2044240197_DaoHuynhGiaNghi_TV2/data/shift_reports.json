@@ -1,0 +1,50 @@
+[
+    {
+        "report_code": "BC-20261214-SANG-1080",
+        "export_time": "2026-12-14 12:57:53",
+        "staff_name": "nv123",
+        "shift_name": "Ca Sáng (06h-14h)",
+        "total_revenue": 142000.0,
+        "record_count": 3,
+        "file_path": "D:\\Code\\Đồ Án Môn\\Smart Parking - Ban Cap Nhat\\sample_data\\BaoCao_CaTruc_Mau.csv",
+        "signature": "119FEB4DD42E7683E1EA27523E46D43E7EDA6660EA010D8F5991C9F0E2341FAE",
+        "is_read": true,
+        "is_archived": false
+    },
+    {
+        "report_code": "BC-20261029-SANG-9167",
+        "export_time": "2026-10-29 14:52:15",
+        "staff_name": "admin",
+        "shift_name": "Ca Sáng (06h-14h)",
+        "total_revenue": 40000.0,
+        "record_count": 1,
+        "file_path": "D:\\Code\\Đồ Án Môn\\Smart Parking - Ban Cap Nhat\\test_auto_export.csv",
+        "signature": "1DE3C29ED523D28B0EBB8124F37C05BB8E8AA49D6500BCB8F1D8464993031987",
+        "is_read": true,
+        "is_archived": false
+    },
+    {
+        "report_code": "BC-20261029-SANG-2362",
+        "export_time": "2026-10-29 14:50:13",
+        "staff_name": "admin",
+        "shift_name": "Ca Sáng (06h-14h)",
+        "total_revenue": 40000.0,
+        "record_count": 1,
+        "file_path": "D:\\Code\\Đồ Án Môn\\Smart Parking - Ban Cap Nhat\\test_export_now.csv",
+        "signature": "992725BFD52BA7B433A6F0F879F053485C7B5547846986FB9FE6BC52113375D8",
+        "is_read": true,
+        "is_archived": false
+    },
+    {
+        "report_code": "BC-20261029-SANG-4460",
+        "export_time": "2026-10-29 14:43:20",
+        "staff_name": "staff123",
+        "shift_name": "Ca Sáng (06:00 - 14:00)",
+        "total_revenue": 40000.0,
+        "record_count": 1,
+        "file_path": "D:\\Code\\Đồ Án Môn\\Smart Parking - Ban Cap Nhat\\data\\test_notification_flow.csv",
+        "signature": "ABCFD70F1EB9EC36A76B0033DC369E1566B3FA7689BC028A2F6178FCC6C02903",
+        "is_read": true,
+        "is_archived": false
+    }
+]
